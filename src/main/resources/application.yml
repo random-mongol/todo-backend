@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: task-manager
+
+jwt:
+  secret: "your-secret-key-change-this-in-production-must-be-at-least-256-bits-long"
+  expiration: 86400000 # 24 hours in milliseconds
+
+logging:
+  level:
+    com.taskmanager: INFO
